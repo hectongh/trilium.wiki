@@ -3,7 +3,7 @@ Trilium项目的基本概述可以在该项目的主页上找到：[https://gith
 
 
 # 文献资料
-该[Wiki](https://github.com/hectongh/trilium/wiki)包含有关某些功能更详细和更深入的信息，请参阅侧边栏以获取有关所有可用页面的列表。  
+该[Wiki](https://github.com/hectongh/trilium/wiki)包含有关某些功能更详细和更深入的信息，请参阅侧边栏以获取所有有关可用页面的列表。  
 # 快速开始
 ## 选择安装模式
 **仅限于本地的桌面应用程序**-只在本地使用的独立应用程序，且笔记存档保存于本地电脑中。  
