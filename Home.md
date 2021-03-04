@@ -1,5 +1,5 @@
 # 概述
-Trilium项目的基本概述可以在该项目的主页上找到：[https: //github.com/zadam/trilium/](https: //github.com/zadam/trilium/)
+Trilium项目的基本概述可以在该项目的主页上找到：[https://github.com/zadam/trilium/](https://github.com/zadam/trilium/)
 
 
 # 文献资料
